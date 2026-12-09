@@ -1,0 +1,16 @@
+ALGORITMA Lingkaran
+
+DEKLARASI
+    PI = 3.14159
+    r, luas, keliling : double
+
+DESKRIPSI
+    INPUT r
+
+    luas = PI * r * r
+    keliling = 2 * PI * r
+
+    OUTPUT luas
+    OUTPUT keliling
+
+SELESAI

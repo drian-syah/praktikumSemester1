@@ -1,0 +1,17 @@
+ALGORITMA Biodata
+
+DEKLARASI
+    nama : string
+    umur : integer
+    ipk : double
+
+DESKRIPSI
+    INPUT nama
+    INPUT umur
+    INPUT ipk
+
+    OUTPUT nama
+    OUTPUT umur
+    OUTPUT ipk
+
+SELESAI
