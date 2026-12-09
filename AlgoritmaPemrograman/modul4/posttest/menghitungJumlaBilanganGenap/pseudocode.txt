@@ -1,0 +1,29 @@
+ALGORITMA JumlahBilanganGenap
+
+DEKLARASI
+    i, jumlahFor, jumlahWhile : integer
+
+DESKRIPSI
+    jumlahFor = 0
+
+    FOR i = 1 TO 100
+        JIKA i MOD 2 == 0 MAKA
+            jumlahFor = jumlahFor + i
+        AKHIR JIKA
+    END FOR
+
+    jumlahWhile = 0
+    i = 1
+
+    WHILE i <= 100
+        JIKA i MOD 2 == 0 MAKA
+            jumlahWhile = jumlahWhile + i
+        AKHIR JIKA
+
+        i = i + 1
+    END WHILE
+
+    OUTPUT jumlahFor
+    OUTPUT jumlahWhile
+
+SELESAI

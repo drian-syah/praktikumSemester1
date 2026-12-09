@@ -1,0 +1,17 @@
+ALGORITMA TabelPerkalian
+
+DEKLARASI
+    n, i, j : integer
+
+DESKRIPSI
+    INPUT n
+
+    FOR i = 1 TO n
+        FOR j = 1 TO n
+            OUTPUT i * j
+        END FOR
+
+        OUTPUT BARIS BARU
+    END FOR
+
+SELESAI

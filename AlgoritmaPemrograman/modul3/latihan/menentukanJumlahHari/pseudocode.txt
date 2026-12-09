@@ -1,0 +1,37 @@
+ALGORITMA JumlahHariBulan
+
+DEKLARASI
+    bulan, tahun, jumlahHari : integer
+
+DESKRIPSI
+    INPUT bulan
+    INPUT tahun
+
+    JIKA bulan < 1 ATAU bulan > 12
+       ATAU tahun <= 0 MAKA
+        OUTPUT "Input tidak valid"
+
+    ELSE
+        SWITCH bulan
+
+            CASE 1, 3, 5, 7, 8, 10, 12:
+                jumlahHari = 31
+
+            CASE 4, 6, 9, 11:
+                jumlahHari = 30
+
+            CASE 2:
+                JIKA tahun MOD 400 == 0
+                   ATAU (tahun MOD 4 == 0
+                   DAN tahun MOD 100 != 0) MAKA
+                    jumlahHari = 29
+                ELSE
+                    jumlahHari = 28
+                AKHIR JIKA
+
+        END SWITCH
+
+        OUTPUT jumlahHari
+    AKHIR JIKA
+
+SELESAI

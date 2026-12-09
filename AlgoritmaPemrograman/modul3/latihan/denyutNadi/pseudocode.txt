@@ -1,0 +1,23 @@
+ALGORITMA KategoriDenyutNadi
+
+DEKLARASI
+    bpm : integer
+
+DESKRIPSI
+    INPUT bpm
+
+    JIKA bpm <= 0 MAKA
+        OUTPUT "Input tidak valid"
+
+    ELSE JIKA bpm < 60 MAKA
+        OUTPUT "Rendah"
+
+    ELSE JIKA bpm <= 100 MAKA
+        OUTPUT "Normal"
+
+    ELSE
+        OUTPUT "Tinggi"
+
+    AKHIR JIKA
+
+SELESAI

@@ -1,0 +1,35 @@
+ALGORITMA MenuKalkulator
+
+DEKLARASI
+    pilihan : integer
+    a, b : double
+
+DESKRIPSI
+    DO
+        TAMPILKAN MENU
+        INPUT pilihan
+
+        SWITCH pilihan
+
+            CASE 1:
+                INPUT a, b
+                OUTPUT a + b
+                BREAK
+
+            CASE 2:
+                INPUT a, b
+                OUTPUT a - b
+                BREAK
+
+            CASE 3:
+                OUTPUT "Program selesai"
+                BREAK
+
+            DEFAULT:
+                OUTPUT "Pilihan tidak valid"
+
+        END SWITCH
+
+    WHILE pilihan != 3
+
+SELESAI
