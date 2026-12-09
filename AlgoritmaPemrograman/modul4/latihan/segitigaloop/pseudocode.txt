@@ -1,0 +1,19 @@
+Judul: Segitiga 
+Deklarasi
+    tinggi: Integer
+    i, j, k : Integer
+
+Deskripsi   
+    tinggi <- 5
+    for i <- 5 TO tinggi DO
+
+        for j <- 1 TO (tinggi - i) DO
+            output " "
+        endfor
+
+        for k <- 1 TO (2 * i - 1) DO
+            output "*"
+        endfor
+    output baris baru
+    endfor
+END ALGORITMA

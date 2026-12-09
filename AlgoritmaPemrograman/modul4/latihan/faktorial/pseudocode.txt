@@ -1,0 +1,36 @@
+ALGORITMA FaktorialFibonacci
+
+DEKLARASI
+    n, i : integer
+    faktorial, a, b, c : long long
+
+DESKRIPSI
+    DO
+        INPUT n
+
+        JIKA n < 1 ATAU n > 20 MAKA
+            OUTPUT "Input tidak valid"
+        AKHIR JIKA
+
+    WHILE n < 1 ATAU n > 20
+
+    faktorial = 1
+
+    FOR i = 1 TO n
+        faktorial = faktorial * i
+    END FOR
+
+    OUTPUT faktorial
+
+    a = 1
+    b = 1
+
+    FOR i = 1 TO n
+        OUTPUT a
+
+        c = a + b
+        a = b
+        b = c
+    END FOR
+
+SELESAI
