@@ -1,0 +1,32 @@
+Pseudocode StrukBelanja
+ALGORITMA StrukBelanja
+
+DEKLARASI:
+    DISKON = 0.10
+    PAJAK = 0.11
+
+    hargaSatuan, subtotal : real
+    nilaiDiskon, hargaSetelahDiskon : real
+    nilaiPajak, totalBayar : real
+    jumlah : integer
+
+DESKRIPSI:
+    OUTPUT "Masukkan harga satuan:"
+    INPUT hargaSatuan
+
+    OUTPUT "Masukkan jumlah barang:"
+    INPUT jumlah
+
+    subtotal = hargaSatuan * jumlah
+    nilaiDiskon = subtotal * DISKON
+    hargaSetelahDiskon = subtotal - nilaiDiskon
+    nilaiPajak = hargaSetelahDiskon * PAJAK
+    totalBayar = hargaSetelahDiskon + nilaiPajak
+
+    OUTPUT subtotal
+    OUTPUT nilaiDiskon
+    OUTPUT hargaSetelahDiskon
+    OUTPUT nilaiPajak
+    OUTPUT totalBayar
+
+SELESAI

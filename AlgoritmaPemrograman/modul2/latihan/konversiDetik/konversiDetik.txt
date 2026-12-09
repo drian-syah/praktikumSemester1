@@ -1,0 +1,18 @@
+pseudocode konversiDetik
+
+ALGORITMA konversiDetik
+
+DEKLARASI
+    totalDetik, jam, menit, detik: integer
+
+DESKRIPSI
+    INPUT totalDetik
+
+    jam  = totalDetik DIV 3600
+    menit = (totalDetik MOD 60) DIV 60
+    detik = totalDetik MOD 60
+
+    OUTPUT jam
+    OUTPUT menit
+    OUTPUT detik
+Selesai
